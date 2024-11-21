@@ -39,5 +39,32 @@ Step 1: Prepare a list of design constraints
 
 |si.no.  | Constraints       |
 |--------|-------------------|
+1.4  Identify constraints
+Step 1: Prepare a list of design constraints
+
+|si.no.  | Constraints       |
+|--------|-------------------|
 |1       |Dimension should be 1.5kg|
 |2       |coin hopping capacity should be up to 999|
+|3       |Coin rolling capacity     |
+|4       |Cost of the machine should be within 1000|
+|5       |Machine should be light weigh
+|1       |Dimension should be 1.5kg|
+|2       |coin hopping capacity should be up to 999|
+|3       |Coin rolling capacity     |
+|4       |Cost of the machine should be within 1000|
+|5       |Machine should be light weighted|
+
+Problem definition version 1.2:
+
+1.5 Establish functions:
+Prepare a list of design function:
+|si.no.| Functions          |
+|------|--------------------|
+|1     |Machine should accept coins|
+|2     |It should display coin count|
+|3     |Machine should have reset option|
+|4     |It should have start and stop button|
+
+Problem definition version 1.3:
+Design a coin counting machine, which should be portable and user friendly. Its budget should not exceed RP.1000 The machine should save time and it should have reset option. It should have start and stop point It should have speed coin counting capacity.
