@@ -34,11 +34,7 @@
 Problem definition version 1:
  Design a semiautomatic coin counting machine, Which is able to do accurate counting, It should be portable and user friendly.
 
-1.4  Identify constraints
-Step 1: Prepare a list of design constraints
 
-|si.no.  | Constraints       |
-|--------|-------------------|
 1.4  Identify constraints
 Step 1: Prepare a list of design constraints
 
