@@ -13,15 +13,7 @@
 |11   |Does it has automatic coin rolling capacity |Yes                            |          |         |Yes       |
 
 1.2  Basic survey and requirements:
-
-|si.no  | Observations from survey             | Requirements                 |
-|-------|--------------------------------------|------------------------------|
-|1      |What is its dimension                 | 1.5kg,10-20 inches           |
-|2      |Does it has hopper capacity           |Yes it will have hopper capacity|
-|3      |Cost                                  |Machine should be built with minimum budget|
-|4      |Materials to be used                  |Materials should be light weight  |
-
-1.3   Identifying clients objectives:
+1.3 Identifying clients objective:
 
 |si.no  |   Objectives          |
 |-------|-----------------------|
