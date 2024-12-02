@@ -33,15 +33,10 @@ Step 1: Prepare a list of design constraints
 |si.no.  | Constraints       |
 |--------|-------------------|
 |1       |Dimension should be 1.5kg|
-|2       |coin hopping capacity should be up to 999|
-|3       |Coin rolling capacity     |
-|4       |Cost of the machine should be within 1000|
-|5       |Machine should be light weigh
+|2       |coin hopping capacity should be up to 99
+|5       |Machine should be light weight
 |6       |Dimension should be 1.5kg|
-|7       |coin hopping capacity should be up to 999|
-|8       |Coin rolling capacity     |
-|9       |Cost of the machine should be within 1000|
-|10       |Machine should be light weighted|
+
 
 Problem definition version 1.2:
 
