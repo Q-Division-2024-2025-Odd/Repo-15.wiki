@@ -1,4 +1,4 @@
-1. 1. 1. * > |si.no| Question                               |Answer                             |Objective |Function |Constraint|
+1. 1. 1. 1. * > |si.no| Question                               |Answer                             |Objective |Function |Constraint|
 |-----|----------------------------------------|-----------------------------------|----------|---------|----------|
 |1    |Does it has accurate counting           |Yes                                |Yes       |         |          |   
 |2    |What is its dimension                   |1.5kg,10-20inches                  |          |         |Yes       |       
