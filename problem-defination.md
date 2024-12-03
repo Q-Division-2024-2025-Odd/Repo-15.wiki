@@ -1,4 +1,4 @@
-
+2.1 Question and answer
  |si.no| Question                               |Answer                             |Objective |Function |Constraint|
 |-----|----------------------------------------|-----------------------------------|----------|---------|----------|
 |1    |Does it has accurate counting           |Yes                                |Yes       |         |          |   
@@ -13,9 +13,9 @@
 |10   |What is its speed counting capacity     |Yes                                |Yes       |         |          |     
 |11   |Does it has automatic coin rolling capacity |Yes                            |          |         |Yes       |
 
-1.2  Basic survey and requirements:
-1.3 Identifying clients objective:
 
+
+2.2  identifying client's objectives
 |si.no  |   Objectives          |
 |-------|-----------------------|
 |1      |Machine should be portable|
@@ -27,10 +27,7 @@
 Problem definition version 1:
  Design a semiautomatic coin counting machine, Which is able to do accurate counting, It should be portable and user friendly.
 
-
-1.4  Identify constraints
-Step 1: Prepare a list of design constraints
-
+2.3 Identify Constraints
 |si.no.  | Constraints       |
 |--------|-------------------|
 |1       |Dimension should be 1.5kg|
@@ -39,10 +36,9 @@ Step 1: Prepare a list of design constraints
 |6       |Dimension should be 1.5kg|
 
 
-Problem definition version 1.2:
 
-1.5 Establish functions:
-Prepare a list of design function:
+
+2.4 Establishing function
 |si.no.| Functions          |
 |------|--------------------|
 |1     |Machine should accept coins|
