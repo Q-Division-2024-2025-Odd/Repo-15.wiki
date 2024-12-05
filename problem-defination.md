@@ -1,7 +1,7 @@
 2.1 Question and answer
  |si.no| Question                               |Answer                             |Objective |Function |Constraint|
 |-----|----------------------------------------|-----------------------------------|----------|---------|----------|
-|1    |Does it has accurate counting           |Yes                                |Yes       |         |          |   
+|1    |Does it has accurate counting           |Tes                                |Yes       |         |          |   
 |2    |What is its dimension                   |1.5kg,10-20inches                  |          |         |Yes       |       
 |3    |Is it portable                          |Yes                                |Yes       |         |          |                           
 |4    |Does it has start and stop point        |Yes                                |          |Yes      |          |                
