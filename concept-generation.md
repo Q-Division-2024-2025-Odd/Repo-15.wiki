@@ -1,5 +1,5 @@
  2.1 Establishing function
--------------------------------------------------------------------------------------------------------------
+
 | serial NO.   |Function from user perspective     | Function from designer perspective   |
 |--------------|-----------------------------------|--------------------------------------|   
 |1             |should count                       |must move digit                       |
