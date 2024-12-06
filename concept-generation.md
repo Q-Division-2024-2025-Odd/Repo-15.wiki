@@ -8,3 +8,28 @@
 |4             |                                   |must have reset option                |
 |5             |                                   |have on and off point                 |   
 |6             |                                   |must take  inputs                     |
+
+2.2 Function tree:
+![Screenshot (44)](https://github.com/user-attachments/assets/43a0a39e-5e5c-454a-9128-59a769cf8890)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
