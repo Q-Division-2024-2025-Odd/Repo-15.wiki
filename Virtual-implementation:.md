@@ -1,6 +1,6 @@
 3.1 Bill of material:
-|Si no. | Part name     |               Specification        |       Quality |
-|-------|---------------|------------------------------------|---------------|
+|Si no. | Part name/drawing     |               Specification        |       Quality | Fabrication process if needed  |
+|-------|-----------------------|------------------------------------|---------------|--------------------------------|
 |1      |                                                       
 |3      |                                
 |4      |                   
