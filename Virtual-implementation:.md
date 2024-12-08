@@ -7,7 +7,7 @@
 |4      |Jumpers                |OTS(off the shell)               |M-M                      | 10           |             -                    |     
 |5      |Jumpers                |OTS(off the shell)               |M-F                      | 7            |             -                    |                                                   
 |6      |Jumpers                |OTS(off the shell)               |F-F                      | 5            |             -                    |                                            
-                                   
+|7      |Dials                  |Foam sheet                       |R=20mm,W=20mm            | 3            |                                  |                                      
 
 3.2 2D sketches:
 ![20241207_090107](https://github.com/user-attachments/assets/c97029fa-56c3-4c78-9cdd-177bb14c9376)
