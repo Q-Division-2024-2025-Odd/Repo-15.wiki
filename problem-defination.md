@@ -19,8 +19,8 @@
 |si.no  |   Objectives          |
 |-------|-----------------------|
 |1      |Machine should be portable|
-|2      |Machine should count accurate values|
-|3      |It should have speed counting capacity|
+|2      |Machine should count accurate counting|
+|3      |machine should be automatic|
 |4      |Machine should save time |
 
 
@@ -30,9 +30,9 @@ Problem definition version 1.1;
 |si.no.  | Constraints       |
 |--------|-------------------|
 |1       |Dimension should be 1.5kg|
-|2       |coin hopping capacity should be up to 99
-|5       |Machine should be light weight
-|6       |Dimension should be 1.5kg|
+|2       |coin hopping capacity should be up to 999|
+|5       |cost of the machine within 1000|
+|6       |machine should be user friendly|
 
 
 
@@ -40,9 +40,8 @@ Problem definition version 1.1;
 2.4 Establishing function
 |si.no.| Functions          |
 |------|--------------------|
-|1     |Machine should accept coins|
-|2     |It should display coin count|
-|3     |Machine should have reset option|
-|4     |It should have start and stop button|
+|1     |It should display coin count|
+|2     |Machine should have reset option|
+|3     |It should have start and stop button|
 
 
