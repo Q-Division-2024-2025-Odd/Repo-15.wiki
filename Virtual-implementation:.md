@@ -4,9 +4,9 @@
 |1      |Gear                   | Acrylic                            |1.T=20,Ri=57mm.Ro=68mm,W=10mm 2.R0=68mm,Ri=57mm,W=10mm,T=8mm,Ro=32mm,Ri=20.5mm,W=20mm| 1each |  Laser cutting |                                                      
 |2      |  DC motor             | OTS(off the shell) component    | 5v                      | 1            |             -                    |                              
 |3      | Small breadboard      |OTS(off the shell)               | 400 points              | 1            |             -                    |         
-|4      |Jumpers                |OTS(off the shell)               |M-M                      |              |             -                    |     
-|5      |Jumpers                |OTS(off the shell)               |M-F                      |              |             -                    |                                                   
-|6      |Jumpers                |OTS(off the shell)               |F-F                      |              |             -                    |                                            
+|4      |Jumpers                |OTS(off the shell)               |M-M                      | 10           |             -                    |     
+|5      |Jumpers                |OTS(off the shell)               |M-F                      | 7            |             -                    |                                                   
+|6      |Jumpers                |OTS(off the shell)               |F-F                      | 5            |             -                    |                                            
                                    
 
 3.2 2D sketches:
