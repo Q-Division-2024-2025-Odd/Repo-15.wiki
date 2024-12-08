@@ -1,7 +1,7 @@
 3.1 Bill of material:
-|Si no. | Part name/drawing     |               Specification        |       Quality | Fabrication process if needed  |
-|-------|-----------------------|------------------------------------|---------------|--------------------------------|
-|1      |Gear                   | Acrylic                            |1.T=20,Ri=57mm.Ro=68mm,W=10mm 2.R0=68mm,Ri=57mm,W=10mm,T=8mm,Ro=32mm,Ri=20.5mm,W=20mm| 1each |Laser cutting |                                                      
+|Si no. | Part name/drawing     | Name of the consumable           |   Specification        |       Quality | Fabrication process if needed  |
+|-------|-----------------------|----------------------------------|------------------------|---------------|--------------------------------|
+|1      |Gear                   | Acrylic                            |1.T=20,Ri=57mm.Ro=68mm,W=10mm 2.R0=68mm,Ri=57mm,W=10mm,T=8mm,Ro=32mm,Ri=20.5mm,W=20mm| 1each |  Laser cutting |                                                      
 |3      |                                
 |4      |                   
 |5      |                                    
