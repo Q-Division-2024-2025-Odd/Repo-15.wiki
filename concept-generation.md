@@ -13,11 +13,12 @@
 ![Screenshot (44)](https://github.com/user-attachments/assets/43a0a39e-5e5c-454a-9128-59a769cf8890)
 
 2.3 Morphological chart:
-|si no. | sub functions | Mean 1             | Mean 2           | Mean 3           | Mean 4          |
-|-------|---------------|--------------------|------------------|------------------|-----------------|
-|1      |Reset option   |   
-
-
+|si no. | sub functions | Mean 1             | Mean 2           | Mean 3           |
+|-------|---------------|--------------------|------------------|------------------|
+|1      |Reset option   | Button reset       | Remote reset     | Lever reset      |  
+|2      | Show counts   |Analog needle       | Segment display  | Rotating dials   |
+|3      | Move digits   | Stepper motor      | Servo motor      | DC gear motor    |
+|4      |User input     |Voice command       | Keyboard input   | Hand input       |  
 
 
 
