@@ -1,17 +1,17 @@
 2.1 Question and answer
  |si.no| Question                               |Answer                             |Objective |Function |Constraint|
 |-----|----------------------------------------|-----------------------------------|----------|---------|----------|
-|1    |Does it has accurate counting           |Tes                                |Yes       |         |          |   
-|2    |What is its dimension                   |1.5kg,10-20inches                  |          |         |Yes       |       
-|3    |Is it portable                          |Yes                                |Yes       |         |          |                           
+|1    |Does it has accurate counting           |yes                                |Yes       |         |          |   
+|2    |What should be the is its dimension     |1.5kg,10-20inches                  |          |         |Yes       |       
+|3    |machine should be fixed or portable     |machine should be portable         |Yes       |         |          |                           
 |4    |Does it has start and stop point        |Yes                                |          |Yes      |          |                
 |5    |Does it has reset option                |Yes                                |          |Yes      |          | 
 |6    |Will it save our time                   |yes                                |Yes       |         |          |
 |7    |Does it has coin hopper capacity        |Up to 999                          |          |         |Yes       |  
 |8    |Will it show the total display coins    |Yes                                |          |Yes      |          |
-|9    |Will it accept coins                    |Yes                                |          |Yes      |          |
-|10   |What is its speed counting capacity     |Yes                                |Yes       |         |          |     
-|11   |Does it has automatic coin rolling capacity |Yes                            |          |         |Yes       |
+|9    |how much can cost of the machine?       |it will cost within 1000           |          |         |Yes       |          
+|10   |should machine be automatic or manual   |machine should be  automatic       |Yes       |         |          |     
+|11   |should machine be user friendly         |Yes                                |          |         |Yes       |
 
 
 
