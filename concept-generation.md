@@ -21,6 +21,13 @@
 |4      |User input     |Voice command       | Keyboard input   | Hand input       | 
 
 2.4 Generated concept:
+| si no. | Subfunctions  | Concept1   |Concept2    |Concept3    |
+|--------|---------------|------------|------------|------------|
+|1       |Reset option   |Button reset| Remote reset| Lever reset |
+|2       |Show count     | Analog needle| Segment display | Rotating dials |
+|3       |Move digits    | Stepper motor | Servo motor | DC motor |
+|4       |User input     | IR remote      | Numeric keypad | Hand input | 
+
  
 
 
