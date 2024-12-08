@@ -24,8 +24,7 @@
 |4      |Machine should save time |
 
 
-Problem definition version 1:
- Design a semiautomatic coin counting machine, Which is able to do accurate counting, It should be portable and user friendly.
+Problem definition version 1.1;
 
 2.3 Identify Constraints
 |si.no.  | Constraints       |
@@ -46,5 +45,4 @@ Problem definition version 1:
 |3     |Machine should have reset option|
 |4     |It should have start and stop button|
 
-Problem definition version 1.3:
-Design a coin counting machine, which should be portable and user friendly. Its budget should not exceed RP.1000 The machine should save time and it should have reset option. It should have start and stop point It should have speed coin counting capacity.
+
