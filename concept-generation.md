@@ -13,9 +13,11 @@
 ![Screenshot (44)](https://github.com/user-attachments/assets/43a0a39e-5e5c-454a-9128-59a769cf8890)
 
 2.3 Morphological chart:
-|si no. | sub functions | Mean 1 | Mean 2 | Mean 3 | Mean 4 |
-|-------|---------------|--------|--------|--------|--------|
-|1      |
+|si no. | sub functions | Mean 1             | Mean 2           | Mean 3           | Mean 4          |
+|-------|---------------|--------------------|------------------|------------------|-----------------|
+|1      |Reset option   |   
+
+
 
 
 
