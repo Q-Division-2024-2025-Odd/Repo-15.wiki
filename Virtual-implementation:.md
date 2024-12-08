@@ -3,10 +3,11 @@
 |-------|-----------------------|----------------------------------|------------------------|---------------|--------------------------------|
 |1      |Gear                   | Acrylic                            |1.T=20,Ri=57mm.Ro=68mm,W=10mm 2.R0=68mm,Ri=57mm,W=10mm,T=8mm,Ro=32mm,Ri=20.5mm,W=20mm| 1each |  Laser cutting |                                                      
 |2      |  DC motor             | OTS(off the shell) component    | 5v                      | 1            |             -                    |                              
-|3      | Small breadboard      | OTS(off the shell)              | 400 points               | 1           |             -        
-|4      |                                    
-|5      |                                                      
-
+|3      | Small breadboard      | OTS(off the shell)              | 400 points              | 1            |             -                    |         
+|4      |Jumpers                |M-M                              |                         |              |             -                    |              
+|5      |Jumpers                |M-F                              |                         |              |             -                    |                
+|6      |Jumpers                |F-F                              |                         |              |             -                    |
+|7      | 
 
 3.2 2D sketches:
 ![20241207_090107](https://github.com/user-attachments/assets/c97029fa-56c3-4c78-9cdd-177bb14c9376)
