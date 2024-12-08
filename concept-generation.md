@@ -18,7 +18,10 @@
 |1      |Reset option   | Button reset       | Remote reset     | Lever reset      |  
 |2      | Show counts   |Analog needle       | Segment display  | Rotating dials   |
 |3      | Move digits   | Stepper motor      | Servo motor      | DC gear motor    |
-|4      |User input     |Voice command       | Keyboard input   | Hand input       |  
+|4      |User input     |Voice command       | Keyboard input   | Hand input       | 
+
+2.4 Generated concept:
+ 
 
 
 
