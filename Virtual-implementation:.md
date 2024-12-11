@@ -16,4 +16,5 @@
 ![20241207_090052](https://github.com/user-attachments/assets/be1ae54b-c15a-4412-ad49-38c214b997d8)
 
 3.3 circuit diagram
-https://www.circuito.io/app?components=513,360217,773723,7654323
+![image](https://github.com/user-attachments/assets/7314d56f-7d20-4bdd-8528-6c0eb11828b8)
+
