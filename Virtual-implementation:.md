@@ -1,5 +1,5 @@
 3.1 Bill of material:
-|Si no. | Part name/drawing     | Name of the consumable           |   Specification        |       Quality | Fabrication process if needed  |
+|Si no. | Part name/drawing     | Name of the consumable           |   Specification        |       Quantity | Fabrication process if needed  |
 |-------|-----------------------|----------------------------------|------------------------|---------------|--------------------------------|
 |1      |Gear                   | Acrylic                            |1.T=20,Ri=57mm.Ro=68mm,W=10mm 2.R0=68mm,Ri=57mm,W=10mm,T=8mm,Ro=32mm,Ri=20.5mm,W=20mm| 3 |  Laser cutting |                                                      
 |2      |  DC motor             | OTS(off the shell) component    | 5v                      | 1            |             -                    |                              
