@@ -7,7 +7,7 @@
 |4      |Jumpers                |OTS(off the shell)               |M-M                      | 10           |             -                    |     
 |5      |Jumpers                |OTS(off the shell)               |M-F                      | 7            |             -                    |                                                   
 |6      |Jumpers                |OTS(off the shell)               |F-F                      | 5            |             -                    |                                            
-|7      |Dials                  |Foam sheet                       |R=20mm,W=10mm            | 6            |                                  |                                      
+|7      |Dials                  |Foam sheet                       |R=20mm,W=10mm            | 3           |                                  |                                      
 |8      |Side face              | Acrylic                         |l=220mm,b=160mm,h=20mm   | 2            |             -                    |
 |9      |Front view             | Acrylic                         |l=220mm,b=5mm            | 1            |                                  |
 |10     |Top view               | Acrylic                         |l=5mm,b=150mm            | 1            |             -                    |
