@@ -61,8 +61,8 @@ td
 
 components   required | dimensions | volume | total volume | weight | quantity | unit embodied energy(MJ) | total embodied energy(MJ)
 -- | -- | -- | -- | -- | -- | -- | --
-acrylic sheet | d=136mm^2,t=5mm | 680mm^3 | 2040 | 7.66 | 3 | 2872.5 | 8,618
-acrylic sheet | d=165mm^2,t=5mm | 825mm^3 | 495 | 9.212 | 6 | 5434 | 20724
+acrylic sheet(Gear) | d=136mm^2,t=5mm | 680mm^3 | 2040 | 7.66 | 3 | 2872.5 | 8,618
+acrylic sheet(dials) | d=165mm^2,t=5mm | 825mm^3 | 495 | 9.212 | 6 | 5434 | 20724
 acrylic sheet | d=400mm^2,t=10mm | 400mm^3 | 1200 | 0.46 | 3 | 172.5 | 5175
 
 
