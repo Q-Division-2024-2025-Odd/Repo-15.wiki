@@ -19,6 +19,26 @@
 ![20241207_090056](https://github.com/user-attachments/assets/aa4e9863-93a9-4be9-b25f-9898d4d17cf7)
 ![20241207_090052](https://github.com/user-attachments/assets/be1ae54b-c15a-4412-ad49-38c214b997d8)
 
-3.3 circuit diagram
+
+![Screenshot 2025-01-15 193151](https://github.com/user-attachments/assets/d0ea89fa-fed5-4192-bfd9-a6aff0e07074)
+![Screenshot 2025-01-15 193216](https://github.com/user-attachments/assets/4ac74900-5b2b-468e-be41-1e59374a8589)
+![Screenshot 2025-01-15 193239](https://github.com/user-attachments/assets/d6226172-e022-40c5-82d1-a3545402a9f8)
+![Screenshot 2025-01-15 193304](https://github.com/user-attachments/assets/a6744ccb-e08b-4a04-a842-84a928d1e87e)
+![Screenshot 2025-01-15 193333](https://github.com/user-attachments/assets/44e19fe0-7085-44f0-b4d2-6b5b2d5202e6)
+![Screenshot 2025-01-15 193635](https://github.com/user-attachments/assets/f99b98be-8391-4aa3-9947-66e4d4b5382f)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![image](https://github.com/user-attachments/assets/7314d56f-7d20-4bdd-8528-6c0eb11828b8)
 
