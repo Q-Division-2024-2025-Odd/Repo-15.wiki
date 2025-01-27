@@ -9,7 +9,15 @@
 |5             |                                   |have on and off point                 |   
 |6             |                                   |must take  inputs                     |
 
+
+
+
 2.2 Function tree:
+
+
+
+
+
 ![Screenshot (44)](https://github.com/user-attachments/assets/43a0a39e-5e5c-454a-9128-59a769cf8890)
 
 2.3 Morphological chart:
@@ -27,6 +35,16 @@
 |2       |Show count     | Analog needle| Segment display | Rotating dials |
 |3       |Move digits    | Stepper motor | Servo motor | DC motor |
 |4       |User input     | IR remote      | Numeric keypad | Hand input | 
+
+selected design;
+
+
+
+
+
+![coin count](https://github.com/user-attachments/assets/f70657f2-fc43-4054-abfa-909506a3894f)
+
+
 
  
 
