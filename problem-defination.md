@@ -27,13 +27,16 @@ Problem definition version 1.1;
 The coin counting machine has accurate counting and It is portable, and it will save our time by counting the coins, Machine will be user friendly, and it will be automatic .
 
 2.3 Identify Constraints
-|si.no.  | Constraints       |
-|--------|-------------------|
-|1       |Dimension should be 1.5kg|
-|2       |coin hopping capacity should be up to 999|
-|5       |cost of the machine within 1000|
-|6       |machine should be user friendly|
+|si.no.| Constraints       |
+|------|-------------------|
+|1  |Dimension should be 1.5kg|
+|2  |coin hopping capacity should be up to 999|
+|5  |cost of the machine within 1000|
+|6  |machine should be user friendly|
+
+
 problem definatiton version 1.2
+The  counting machine has accurate counting and It is portable,  it will save our time by counting the coins,machine will be user friendly,and it will be automatic ,it will have start and stop point  it also have reset option, will display the total coin.
 
 
 
@@ -46,5 +49,7 @@ problem definatiton version 1.2
 |1     |It should display coin count|
 |2     |Machine should have reset option|
 |3     |It should have start and stop button|
+
+problem defination Version 1.3
 
 
