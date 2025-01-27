@@ -20,6 +20,3 @@ Score(+) |   | 0 |   | 30 | 0
 Score (-) |   | 18 |   | 0 | 31
 Total |   | -18 | 0 | 30 | -31
 
-<!--EndFragment-->
-</body>
-</html>
