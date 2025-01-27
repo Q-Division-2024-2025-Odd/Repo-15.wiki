@@ -23,8 +23,8 @@
 |3      |machine should be automatic|
 |4      |Machine should save time |
 
-
 Problem definition version 1.1;
+The coin counting machine has accurate counting and It is portable, and it will save our time by counting the coins, Machine will be user friendly, and it will be automatic .
 
 2.3 Identify Constraints
 |si.no.  | Constraints       |
@@ -33,6 +33,9 @@ Problem definition version 1.1;
 |2       |coin hopping capacity should be up to 999|
 |5       |cost of the machine within 1000|
 |6       |machine should be user friendly|
+problem definatiton version 1.2
+
+
 
 
 
