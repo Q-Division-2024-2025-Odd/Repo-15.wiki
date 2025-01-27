@@ -51,5 +51,5 @@ The  counting machine has accurate counting and It is portable,  it will save ou
 |3     |It should have start and stop button|
 
 problem defination Version 1.3
-
+The counting machine has accurate counting, and It is portable , It will save our time by counting coins, Machine will be user friedly, and it will be automatic, It will have start and stop point, It also have reset option, will display the total coin , The weight of the machine will be 1.5kg and length 10-20inches , It has coin hopper capacity upto 999, The cost of the machine will be within 1000, It has automatic coin rolling capacity.
 
